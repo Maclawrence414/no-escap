@@ -1,0 +1,6 @@
+{
+  "name": "NO ESCAPE",
+  "description": "A 2D top-down survival horror labyrinth game across 100 levels and 10 chapters. Find the keys, evade intelligent Wardens, solve puzzles, and survive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

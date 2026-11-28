@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #070709;
+    font-family: var(--font-sans);
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes subtle-vignette-breathe {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.danger-vignette-active {
+  animation: subtle-vignette-breathe 0.9s ease-in-out infinite;
+}
+
+/* Custom subtle scrollbars for level select and settings modals */
+.horror-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.horror-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 15, 20, 0.8);
+}
+.horror-scroll::-webkit-scrollbar-thumb {
+  background: rgba(127, 29, 29, 0.65);
+  border-radius: 3px;
+}
+.horror-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(185, 28, 28, 0.85);
+}
